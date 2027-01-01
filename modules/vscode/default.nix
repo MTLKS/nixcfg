@@ -12,7 +12,6 @@ in {
       profiles.default = {
         extensions = with pkgs.vscode-extensions; [
           bbenoist.nix
-          github.copilot
           humao.rest-client
         ];
         userSettings = {

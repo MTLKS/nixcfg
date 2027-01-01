@@ -67,13 +67,13 @@ in {
           "${mod}+a" = "focus parent";
           "${mod}+c" = "exec LC_MONETARY=ms_MY.utf8 rofi -show calc -modi calc -no-show-match -no-sort -no-persist-history -kb-accept-entry Control+Return -kb-accept-custom Return -calc-command \"echo -n '{result}' | xclip -selection clipboard\"";
           "${mod}+f" = "fullscreen toggle";
-          "${mod}+n" = "exec redshift -P -O 4500K";
+          "${mod}+n" = "exec gammastep -P -O 4500K";
           "${mod}+q" = "floating toggle";
           "${mod}+r" = "mode resize";
           "${mod}+x" = "exec thunar";
 
           "${mod}+Shift+c" = "reload";
-          "${mod}+Shift+n" = "exec redshift -x";
+          "${mod}+Shift+n" = "exec gammastep -x";
 
           "Print" = "exec --no-startup-id maim --select | xclip -selection clipboard -t image/png";
         };
@@ -221,8 +221,8 @@ in {
 
     home.packages = with pkgs; [
       dconf #gtk
+      gammastep
       maim
-      redshift
       xclip
     ];
   };
